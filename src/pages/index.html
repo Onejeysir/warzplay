@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<!--@head-->
+<title>PIXEL PLAY | Ordinateurs, téléphones, consoles et jeux vidéo à Douala</title>
+<meta name="description" content="PIXEL PLAY à Bonamoussadi, Douala : ordinateurs, téléphones, consoles PS4 et PS5 et jeux vidéo. Achat et vente d'appareils, commande sur WhatsApp.">
+</head>
+<body data-page="home" data-nav="home" data-types="console,appareil" data-cats="1" class="min-h-screen">
+<!--@header-->
+<main id="main" tabindex="-1" class="outline-none">
+<section class="on-violet bg-violet text-smoke">
+  <div class="wrap py-9 md:py-12">
+    <h1 class="rise">Jeux, consoles<br>et high-tech.</h1>
+    <p class="rise rise-2 mt-5"><a class="inline-flex min-h-[44px] items-center gap-2 font-bold underline decoration-2 underline-offset-4" href="vendre-mon-appareil.html">Vendre mon appareil {{icon:arrow}}</a></p>
+  </div>
+</section>
+
+<section id="carousel-box" class="wrap pt-8 md:pt-10" aria-labelledby="carousel-title" hidden>
+  <h2 id="carousel-title" class="sr">Appareils à la une</h2>
+  <div id="carousel"></div>
+</section>
+
+<section id="catalogue" class="wrap scroll-mt-24 py-10 md:py-14" aria-labelledby="catalogue-title">
+  <h2 id="catalogue-title">Nos appareils</h2>
+  <p class="mt-3 max-w-[56ch] text-mute">Choisissez une catégorie ou recherchez un produit, puis ouvrez sa fiche.</p>
+  <div id="cats" role="group" aria-label="Catégories d'appareils" class="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+    <button type="button" class="catbtn" data-cat="" aria-pressed="true"><span><b>Tous</b><small data-count="">&nbsp;</small></span></button>
+    <button type="button" class="catbtn" data-cat="ordinateur" aria-pressed="false"><span class="tile">{{art:laptop}}</span><span><b>Ordinateurs</b><small data-count="ordinateur">&nbsp;</small></span></button>
+    <button type="button" class="catbtn" data-cat="telephone" aria-pressed="false"><span class="tile">{{art:phone}}</span><span><b>Téléphones</b><small data-count="telephone">&nbsp;</small></span></button>
+    <button type="button" class="catbtn" data-cat="console" aria-pressed="false"><span class="tile">{{art:consoles}}</span><span><b>Consoles de jeux</b><small data-count="console">&nbsp;</small></span></button>
+  </div>
+  <div id="app" class="mt-8"><p class="py-10 text-mute">Chargement du catalogue… Si rien ne s'affiche, activez JavaScript.</p></div>
+</section>
+
+<section class="wrap pb-10 md:pb-14" aria-label="Jeux vidéo et vente d'appareils">
+  <div class="grid gap-5 md:grid-cols-2">
+    <article class="flex flex-col border-l-[6px] border-violet bg-violet-lav p-5 sm:p-6">
+      <h2 class="!text-4xl">Jeux vidéo</h2>
+      <p class="mt-3 max-w-[46ch] text-mute">Jeux numériques et jeux sur disque pour PS4 et PS5.</p>
+      <a class="btn mt-6 self-start" href="jeux.html">Voir les jeux {{icon:arrow}}</a>
+    </article>
+    <article class="flex flex-col border-l-[6px] border-violet bg-violet-lav p-5 sm:p-6">
+      <h2 class="!text-4xl">Vendre mon appareil</h2>
+      <p class="mt-3 max-w-[46ch] text-mute">Proposez votre ordinateur, téléphone ou console à PIXEL PLAY en quelques instants.</p>
+      <a class="btn btn-ghost mt-6 self-start" href="vendre-mon-appareil.html">Faire une proposition {{icon:arrow}}</a>
+    </article>
+  </div>
+</section>
+
+<section class="wrap pb-4" aria-labelledby="faq-title">
+  <div class="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-16">
+    <h2 id="faq-title">Questions fréquentes</h2>
+    <div>
+      <details class="faq"><summary>Comment commander ?</summary><p>Ajoutez vos produits au panier, puis envoyez votre commande par WhatsApp ou par e-mail : le récapitulatif (produits, quantités, prix) est préparé pour vous. Aucune inscription n'est nécessaire.</p></details>
+      <details class="faq"><summary>Puis-je payer en ligne ?</summary><p>Non, le site ne gère aucun paiement. Disponibilité, prix actuel et modalités sont confirmés avec PIXEL PLAY après l'envoi de votre commande.</p></details>
+      <details class="faq"><summary>Mes photos sont-elles envoyées avec ma proposition ?</summary><p>Non : ni WhatsApp ni l'e-mail ne permettent au site de joindre des fichiers. Le message indique le nombre de photos ; vous les joignez vous-même dans la conversation WhatsApp ou dans votre e-mail.</p></details>
+      <details class="faq"><summary>Mon appareil est-il racheté dès l'envoi ?</summary><p>Non. Il s'agit d'une demande d'estimation, étudiée et validée par PIXEL PLAY.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<!--@footer-->
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>

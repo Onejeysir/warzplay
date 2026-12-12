@@ -1,0 +1,10 @@
+node_modules
+
+# Secrets (clé du service d'e-mail) : ne jamais les publier
+.env
+.env.*
+
+!.env.example
+
+# Dossier de publication généré par « npm run build » (recréé sur Vercel)
+dist
